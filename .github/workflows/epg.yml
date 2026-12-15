@@ -24,24 +24,66 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Configurar Deno para YouTube
+        uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+
       - name: Instalar dependências
         run: |
           python -m pip install --upgrade pip
-          pip install requests yt-dlp
+          pip install --upgrade requests yt-dlp
+          yt-dlp --version
+          deno --version
 
       - name: Gerar EPG
         run: python gerar_epg.py
 
       - name: Validar XML
         run: |
-          python -c "import xml.etree.ElementTree as ET; ET.parse('epg_nba_tv_nba_brasil.xml'); print('XML válido')"
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+
+          arquivo = "epg_nba_tv_nba_brasil.xml"
+          root = ET.parse(arquivo).getroot()
+
+          canais = {
+              canal.get("id")
+              for canal in root.findall("channel")
+          }
+
+          programas = root.findall("programme")
+
+          assert "NBATV.us" in canais, "Canal NBA TV ausente"
+          assert "NBABRASIL.br" in canais, "Canal NBA Brasil ausente"
+          assert len(programas) > 0, "XML sem programação"
+
+          for programa in programas:
+              assert programa.get("start"), "Programa sem início"
+              assert programa.get("stop"), "Programa sem fim"
+              assert programa.find("title") is not None, "Programa sem título"
+
+          print("XML válido")
+          print(f"Total de programas: {len(programas)}")
+
+          for canal_id in sorted(canais):
+              total = sum(
+                  1 for p in programas
+                  if p.get("channel") == canal_id
+              )
+              print(f"{canal_id}: {total} programas")
+          PY
 
       - name: Publicar XML no repositório
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add epg_nba_tv_nba_brasil.xml
-          git diff --cached --quiet || (
+
+          if ! git diff --cached --quiet; then
             git commit -m "Atualizar EPG NBA"
             git push
-          )
+          else
+            echo "XML sem alterações. Nenhum commit necessário."
+          fi
