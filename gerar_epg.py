@@ -1,4 +1,4 @@
-            "Transmissao identificada no canal oficial NBA Brasil. "
+"Transmissao identificada no canal oficial NBA Brasil. "
             f"{observacao} "
             f"https://www.youtube.com/watch?v={video_id}"
         )
