@@ -1,48 +1,97 @@
 
-import urllib.request
-import gzip
-import xml.etree.ElementTree as ET
+name: Testar fonte US2 NBA
 
-url = "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz"
+on:
+  workflow_dispatch:
 
-print("Baixando US2...")
+jobs:
+  testar:
+    runs-on: ubuntu-latest
 
-req = urllib.request.Request(
-    url,
-    headers={"User-Agent": "Mozilla/5.0"}
-)
+    steps:
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
 
-with urllib.request.urlopen(req, timeout=120) as r:
-    data = r.read()
+      - name: Testar programacao NBA TV
+        shell: bash
+        run: |
+          python - <<'PY'
+          import urllib.request
+          import gzip
+          import xml.etree.ElementTree as ET
+          import sys
 
-if data[:2] == b"\x1f\x8b":
-    data = gzip.decompress(data)
+          url = "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz"
 
-root = ET.fromstring(data)
+          print("BAIXANDO FONTE US2...")
 
-alvos = [
-    "NBA.TV.HD.us2",
-    "NBA.TV.HD"
-]
+          req = urllib.request.Request(
+              url,
+              headers={"User-Agent": "Mozilla/5.0"}
+          )
 
-for canal in root.findall("channel"):
-    if canal.get("id") in alvos:
-        print("CANAL:", canal.get("id"))
+          try:
+              with urllib.request.urlopen(req, timeout=120) as r:
+                  data = r.read()
 
-for canal_id in alvos:
-    programas = [
-        p for p in root.findall("programme")
-        if p.get("channel") == canal_id
-    ]
+              if data[:2] == b"\x1f\x8b":
+                  data = gzip.decompress(data)
 
-    if programas:
-        print("ID CONFIRMADO:", canal_id)
-        print("TOTAL DE PROGRAMAS:", len(programas))
+              root = ET.fromstring(data)
 
-        for p in programas[:10]:
-            titulo = p.findtext("title", default="Sem titulo")
-            print(p.get("start"), "-", titulo)
+          except Exception as erro:
+              print("ERRO AO BAIXAR OU LER XML:", erro)
+              sys.exit(1)
 
-        break
-else:
-    print("NBA TV sem programas nesta fonte.")
+          alvos = [
+              "NBA.TV.HD.us2",
+              "NBA.TV.HD"
+          ]
+
+          encontrados = []
+
+          for canal in root.findall("channel"):
+              if canal.get("id") in alvos:
+                  encontrados.append(canal.get("id"))
+                  print("CANAL ENCONTRADO:", canal.get("id"))
+
+          if not encontrados:
+              print("NBA TV NAO ENCONTRADA NA US2.")
+              sys.exit(1)
+
+          total = 0
+
+          for canal_id in encontrados:
+              programas = [
+                  p for p in root.findall("programme")
+                  if p.get("channel") == canal_id
+              ]
+
+              print("")
+              print("ID:", canal_id)
+              print("TOTAL DE PROGRAMAS:", len(programas))
+
+              for p in programas[:10]:
+                  titulo = p.findtext(
+                      "title",
+                      default="Sem titulo"
+                  )
+
+                  print(
+                      p.get("start"),
+                      "-",
+                      titulo
+                  )
+
+              total += len(programas)
+
+          if total == 0:
+              print("CANAL ENCONTRADO, MAS SEM PROGRAMACAO.")
+              sys.exit(1)
+
+          print("")
+          print("SUCESSO: PROGRAMACAO ENCONTRADA!")
+          print("TOTAL GERAL:", total)
+          PY
