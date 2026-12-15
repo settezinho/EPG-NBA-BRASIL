@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="EPG NBA Brasil">
+  <channel id="NBATV.us">
+    <display-name>NBA TV</display-name>
+  </channel>
+  <channel id="NBABRASIL.br">
+    <display-name>NBA Brasil</display-name>
+  </channel>
+</tv>
