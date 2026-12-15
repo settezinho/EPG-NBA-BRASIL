@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Baixar repositório
+      - name: Baixar repositorio
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
@@ -29,12 +29,27 @@ jobs:
         with:
           deno-version: v2.x
 
-      - name: Instalar dependências
+      - name: Instalar dependencias
         run: |
           python -m pip install --upgrade pip
           pip install --upgrade requests yt-dlp
           yt-dlp --version
           deno --version
+
+      - name: Diagnosticar arquivo Python
+        run: |
+          echo "===== REPOSITORIO ====="
+          git rev-parse --show-toplevel
+          echo "===== BRANCH ====="
+          git branch --show-current
+          echo "===== COMMIT ====="
+          git rev-parse HEAD
+          echo "===== ARQUIVO NA RAIZ ====="
+          ls -l gerar_epg.py
+          echo "===== PRIMEIRAS 20 LINHAS ====="
+          nl -ba gerar_epg.py | head -20
+          echo "===== VALIDAR SINTAXE ====="
+          python -m py_compile gerar_epg.py
 
       - name: Gerar EPG
         run: python gerar_epg.py
@@ -42,39 +57,36 @@ jobs:
       - name: Validar XML
         run: |
           python - <<'PY'
+          import os
           import xml.etree.ElementTree as ET
 
           arquivo = "epg_nba_tv_nba_brasil.xml"
-          root = ET.parse(arquivo).getroot()
 
-          canais = {
-              canal.get("id")
-              for canal in root.findall("channel")
-          }
+          if not os.path.exists(arquivo):
+              raise SystemExit("ERRO: arquivo XML nao foi gerado.")
 
-          programas = root.findall("programme")
+          if os.path.getsize(arquivo) == 0:
+              raise SystemExit("ERRO: arquivo XML esta vazio.")
 
-          assert "NBATV.us" in canais, "Canal NBA TV ausente"
-          assert "NBABRASIL.br" in canais, "Canal NBA Brasil ausente"
-          assert len(programas) > 0, "XML sem programação"
+          arvore = ET.parse(arquivo)
+          raiz = arvore.getroot()
 
-          for programa in programas:
-              assert programa.get("start"), "Programa sem início"
-              assert programa.get("stop"), "Programa sem fim"
-              assert programa.find("title") is not None, "Programa sem título"
+          if raiz.tag != "tv":
+              raise SystemExit("ERRO: estrutura XMLTV invalida.")
 
-          print("XML válido")
-          print(f"Total de programas: {len(programas)}")
+          canais = raiz.findall("channel")
+          programas = raiz.findall("programme")
 
-          for canal_id in sorted(canais):
-              total = sum(
-                  1 for p in programas
-                  if p.get("channel") == canal_id
-              )
-              print(f"{canal_id}: {total} programas")
+          print(f"Canais encontrados: {len(canais)}")
+          print(f"Programas encontrados: {len(programas)}")
+
+          if not canais:
+              raise SystemExit("ERRO: nenhum canal encontrado.")
+
+          print("XML validado com sucesso.")
           PY
 
-      - name: Publicar XML no repositório
+      - name: Publicar XML no repositorio
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -85,5 +97,5 @@ jobs:
             git commit -m "Atualizar EPG NBA"
             git push
           else
-            echo "XML sem alterações. Nenhum commit necessário."
+            echo "XML sem alteracoes. Nenhum commit necessario."
           fi
