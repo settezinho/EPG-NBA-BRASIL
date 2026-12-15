@@ -1,0 +1,48 @@
+
+import urllib.request
+import gzip
+import xml.etree.ElementTree as ET
+
+url = "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz"
+
+print("Baixando US2...")
+
+req = urllib.request.Request(
+    url,
+    headers={"User-Agent": "Mozilla/5.0"}
+)
+
+with urllib.request.urlopen(req, timeout=120) as r:
+    data = r.read()
+
+if data[:2] == b"\x1f\x8b":
+    data = gzip.decompress(data)
+
+root = ET.fromstring(data)
+
+alvos = [
+    "NBA.TV.HD.us2",
+    "NBA.TV.HD"
+]
+
+for canal in root.findall("channel"):
+    if canal.get("id") in alvos:
+        print("CANAL:", canal.get("id"))
+
+for canal_id in alvos:
+    programas = [
+        p for p in root.findall("programme")
+        if p.get("channel") == canal_id
+    ]
+
+    if programas:
+        print("ID CONFIRMADO:", canal_id)
+        print("TOTAL DE PROGRAMAS:", len(programas))
+
+        for p in programas[:10]:
+            titulo = p.findtext("title", default="Sem titulo")
+            print(p.get("start"), "-", titulo)
+
+        break
+else:
+    print("NBA TV sem programas nesta fonte.")
