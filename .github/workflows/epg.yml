@@ -1,0 +1,104 @@
+
+name: Atualizar EPG NBA
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar-epg:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gerar arquivo XMLTV
+        run: |
+          python - <<'PY'
+          import urllib.request
+          import gzip
+          import xml.etree.ElementTree as ET
+
+          URL = "https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz"
+
+          tv = ET.Element("tv", {
+              "generator-info-name": "EPG NBA Brasil"
+          })
+
+          canais = {
+              "NBATV.us": "NBA TV",
+              "NBABRASIL.br": "NBA Brasil"
+          }
+
+          for canal_id, nome in canais.items():
+              canal = ET.SubElement(tv, "channel", {"id": canal_id})
+              ET.SubElement(canal, "display-name").text = nome
+
+          programas_adicionados = 0
+
+          try:
+              requisicao = urllib.request.Request(
+                  URL,
+                  headers={"User-Agent": "Mozilla/5.0"}
+              )
+
+              with urllib.request.urlopen(requisicao, timeout=60) as resposta:
+                  dados = resposta.read()
+
+              if dados[:2] == b"\x1f\x8b":
+                  dados = gzip.decompress(dados)
+
+              origem = ET.fromstring(dados)
+
+              canais_origem = {}
+
+              for canal in origem.findall("channel"):
+                  nomes = [
+                      (item.text or "").strip().lower()
+                      for item in canal.findall("display-name")
+                  ]
+
+                  if any("nba tv" in nome for nome in nomes):
+                      canais_origem[canal.get("id")] = "NBATV.us"
+
+              for programa in origem.findall("programme"):
+                  canal_original = programa.get("channel")
+
+                  if canal_original in canais_origem:
+                      programa.set("channel", "NBATV.us")
+                      tv.append(programa)
+                      programas_adicionados += 1
+
+              print("Programas NBA TV encontrados:", programas_adicionados)
+
+          except Exception as erro:
+              print("Erro ao consultar a fonte:", erro)
+
+          ET.indent(tv, space="  ")
+
+          ET.ElementTree(tv).write(
+              "epg.xml",
+              encoding="utf-8",
+              xml_declaration=True
+          )
+
+          print("Arquivo epg.xml gerado com sucesso.")
+          PY
+
+      - name: Publicar EPG no GitHub
+        run: |
+          git config user.name "EPG NBA Bot"
+          git config user.email "actions@github.com"
+          git add epg.xml
+          git diff --cached --quiet || git commit -m "Atualizacao automatica EPG NBA"
+          git push
