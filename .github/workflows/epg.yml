@@ -1,265 +1,47 @@
 
-name: Atualizar EPG NBA
+name: Gerar EPG NBA
 
 on:
+  workflow_dispatch:
   schedule:
     - cron: "0 */6 * * *"
-  workflow_dispatch:
 
 permissions:
   contents: write
 
-concurrency:
-  group: epg-nba
-  cancel-in-progress: false
-
 jobs:
-  atualizar-epg:
+  gerar-epg:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Baixar repositorio
+      - name: Baixar repositório
         uses: actions/checkout@v4
         with:
-          ref: main
           fetch-depth: 0
-          persist-credentials: true
 
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Baixar e gerar EPG NBA
+      - name: Instalar dependências
         run: |
-          python - <<'PY'
-          import urllib.request
-          import gzip
-          import re
-          import sys
-          import copy
-          import xml.etree.ElementTree as ET
+          python -m pip install --upgrade pip
+          pip install requests yt-dlp
 
-          FONTES = [
-              "https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz",
-              "https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz"
-          ]
+      - name: Gerar EPG
+        run: python gerar_epg.py
 
-          def normalizar(texto):
-              return re.sub(
-                  r"[^a-z0-9]+",
-                  " ",
-                  texto.lower()
-              ).strip()
+      - name: Validar XML
+        run: |
+          python -c "import xml.etree.ElementTree as ET; ET.parse('epg_nba_tv_nba_brasil.xml'); print('XML válido')"
 
-          def eh_nba_tv(texto):
-              texto = normalizar(texto)
-              return bool(
-                  re.search(r"\bnba tv(?: usa)?\b", texto)
-              )
-
-          tv = ET.Element(
-              "tv",
-              {"generator-info-name": "EPG NBA Brasil"}
+      - name: Publicar XML no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add epg_nba_tv_nba_brasil.xml
+          git diff --cached --quiet || (
+            git commit -m "Atualizar EPG NBA"
+            git push
           )
-
-          for canal_id, nome in [
-              ("NBATV.us", "NBA TV"),
-              ("NBABRASIL.br", "NBA Brasil")
-          ]:
-              canal = ET.SubElement(
-                  tv,
-                  "channel",
-                  {"id": canal_id}
-              )
-              ET.SubElement(
-                  canal,
-                  "display-name"
-              ).text = nome
-
-          programas_adicionados = 0
-          fonte_utilizada = None
-
-          for url in FONTES:
-              print("")
-              print("Consultando fonte:", url)
-
-              try:
-                  requisicao = urllib.request.Request(
-                      url,
-                      headers={
-                          "User-Agent": "Mozilla/5.0",
-                          "Accept": "application/xml,application/gzip,*/*"
-                      }
-                  )
-
-                  with urllib.request.urlopen(
-                      requisicao,
-                      timeout=120
-                  ) as resposta:
-                      dados = resposta.read()
-
-                  if dados[:2] == b"\x1f\x8b":
-                      dados = gzip.decompress(dados)
-
-                  origem = ET.fromstring(dados)
-
-                  canais_encontrados = {}
-
-                  for canal in origem.findall("channel"):
-                      canal_id = canal.get("id", "")
-
-                      nomes = [
-                          item.text or ""
-                          for item in canal.findall("display-name")
-                      ]
-
-                      identificacao = " ".join(
-                          [canal_id] + nomes
-                      )
-
-                      if eh_nba_tv(identificacao):
-                          canais_encontrados[canal_id] = nomes
-
-                          print(
-                              "Canal encontrado:",
-                              canal_id,
-                              nomes
-                          )
-
-                  if not canais_encontrados:
-                      print(
-                          "Esta fonte nao possui NBA TV identificada."
-                      )
-                      continue
-
-                  programas_da_fonte = []
-
-                  for programa in origem.findall("programme"):
-                      canal_original = programa.get("channel")
-
-                      if canal_original in canais_encontrados:
-                          novo = copy.deepcopy(programa)
-                          novo.set("channel", "NBATV.us")
-                          programas_da_fonte.append(novo)
-
-                  if not programas_da_fonte:
-                      print(
-                          "Canal encontrado, mas sem programas."
-                      )
-                      continue
-
-                  for programa in programas_da_fonte:
-                      tv.append(programa)
-
-                  programas_adicionados = len(
-                      programas_da_fonte
-                  )
-
-                  fonte_utilizada = url
-
-                  print(
-                      "Programas encontrados:",
-                      programas_adicionados
-                  )
-
-                  break
-
-              except Exception as erro:
-                  print("Falha nesta fonte:", erro)
-
-          if programas_adicionados == 0:
-              print("")
-              print("ERRO: nenhuma fonte retornou programas reais da NBA TV.")
-              print("O XML anterior sera preservado.")
-              sys.exit(1)
-
-          ET.indent(tv, space="  ")
-
-          ET.ElementTree(tv).write(
-              "epg.xml",
-              encoding="utf-8",
-              xml_declaration=True
-          )
-
-          print("")
-          print("EPG GERADO COM SUCESSO.")
-          print("Fonte:", fonte_utilizada)
-          print("Programas NBA TV:", programas_adicionados)
-          print("NBA Brasil cadastrado sem horarios inventados.")
-          PY
-
-      - name: Validar XMLTV
-        run: |
-          python - <<'PY'
-          import xml.etree.ElementTree as ET
-          import sys
-
-          raiz = ET.parse("epg.xml").getroot()
-
-          canais = {
-              canal.get("id")
-              for canal in raiz.findall("channel")
-          }
-
-          programas = raiz.findall("programme")
-
-          if "NBATV.us" not in canais:
-              print("ERRO: canal NBA TV ausente.")
-              sys.exit(1)
-
-          if "NBABRASIL.br" not in canais:
-              print("ERRO: canal NBA Brasil ausente.")
-              sys.exit(1)
-
-          if not programas:
-              print("ERRO: XML sem programas.")
-              sys.exit(1)
-
-          if any(
-              programa.get("channel") != "NBATV.us"
-              for programa in programas
-          ):
-              print("ERRO: programa associado a canal incorreto.")
-              sys.exit(1)
-
-          print("XMLTV validado com sucesso.")
-          print("Canais:", len(canais))
-          print("Programas reais:", len(programas))
-          PY
-
-      - name: Publicar EPG no GitHub
-        shell: bash
-        run: |
-          set -e
-
-          git config user.name "EPG NBA Bot"
-          git config user.email "actions@github.com"
-
-          git add epg.xml
-
-          if git diff --cached --quiet; then
-            echo "Nenhuma alteracao no EPG."
-            exit 0
-          fi
-
-          git commit -m "Atualizacao automatica EPG NBA"
-
-          for tentativa in 1 2 3; do
-            echo "Tentativa de publicacao: $tentativa"
-
-            git fetch origin main
-
-            git rebase -X theirs origin/main
-
-            if git push origin HEAD:main; then
-              echo "EPG publicado com sucesso!"
-              exit 0
-            fi
-
-            git rebase --abort || true
-            sleep 3
-          done
-
-          echo "ERRO: nao foi possivel publicar o EPG."
-          exit 1
