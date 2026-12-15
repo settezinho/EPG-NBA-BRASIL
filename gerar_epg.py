@@ -150,10 +150,14 @@ def executar_ytdlp(argumentos, timeout=90):
         "yt-dlp",
         "--no-warnings",
         "--ignore-errors",
+        # YouTube exige um runtime JavaScript para extrair alguns
+        # metadados. O workflow já instala o Deno.
         "--js-runtimes",
         "deno",
+        # Obtém os componentes EJS usados pelo yt-dlp para resolver
+        # os desafios atuais do YouTube.
         "--remote-components",
-        "ejs:github"
+        "ejs:github",
     ] + argumentos
 
     resultado = subprocess.run(
@@ -164,11 +168,20 @@ def executar_ytdlp(argumentos, timeout=90):
     )
 
     if not resultado.stdout.strip():
+        erro = (resultado.stderr or "").strip()
+        if erro:
+            # Mantém o log útil sem despejar uma saída enorme no Actions.
+            linhas = erro.splitlines()
+            resumo = " | ".join(linhas[-4:])
+            print(f"yt-dlp sem resultado: {resumo}")
         return None
 
     try:
         return json.loads(resultado.stdout)
-    except json.JSONDecodeError:
+    except json.JSONDecodeError as erro:
+        print(f"yt-dlp retornou JSON inválido: {erro}")
+        trecho = resultado.stdout[:300].replace("\n", " ")
+        print(f"Início da saída recebida: {trecho}")
         return None
 
 
