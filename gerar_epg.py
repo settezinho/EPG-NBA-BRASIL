@@ -149,7 +149,8 @@ def executar_ytdlp(argumentos, timeout=90):
     comando = [
         "yt-dlp",
         "--no-warnings",
-        "--ignore-errors",
+        # Não usar --ignore-errors: ele pode esconder a causa real
+        # da falha na consulta individual ao YouTube.
         # YouTube exige um runtime JavaScript para extrair alguns
         # metadados. O workflow já instala o Deno.
         "--js-runtimes",
@@ -160,29 +161,50 @@ def executar_ytdlp(argumentos, timeout=90):
         "ejs:github",
     ] + argumentos
 
-    resultado = subprocess.run(
-        comando,
-        capture_output=True,
-        text=True,
-        timeout=timeout
-    )
+    try:
+        resultado = subprocess.run(
+            comando,
+            capture_output=True,
+            text=True,
+            timeout=timeout
+        )
+    except subprocess.TimeoutExpired:
+        print(f"yt-dlp excedeu o tempo limite de {timeout}s.")
+        return None
 
-    if not resultado.stdout.strip():
-        erro = (resultado.stderr or "").strip()
-        if erro:
-            # Mantém o log útil sem despejar uma saída enorme no Actions.
-            linhas = erro.splitlines()
-            resumo = " | ".join(linhas[-4:])
-            print(f"yt-dlp sem resultado: {resumo}")
+    stdout = (resultado.stdout or "").strip()
+    stderr = (resultado.stderr or "").strip()
+
+    if not stdout:
+        print(f"yt-dlp terminou com código: {resultado.returncode}")
+        if stderr:
+            linhas = stderr.splitlines()
+            print("ERRO yt-dlp: " + " | ".join(linhas[-8:]))
+        else:
+            print("yt-dlp não retornou conteúdo nem mensagem de erro.")
         return None
 
     try:
-        return json.loads(resultado.stdout)
+        dados = json.loads(stdout)
     except json.JSONDecodeError as erro:
         print(f"yt-dlp retornou JSON inválido: {erro}")
-        trecho = resultado.stdout[:300].replace("\n", " ")
-        print(f"Início da saída recebida: {trecho}")
+        print(f"Início da saída recebida: {stdout[:500].replace(chr(10), ' ')}")
+        if stderr:
+            print("Saída de erro: " + " | ".join(stderr.splitlines()[-8:]))
         return None
+
+    if dados is None:
+        print("yt-dlp retornou JSON null (sem metadados).")
+        if stderr:
+            print("Detalhes: " + " | ".join(stderr.splitlines()[-8:]))
+        return None
+
+    if resultado.returncode != 0:
+        print(f"yt-dlp retornou código {resultado.returncode} apesar do JSON.")
+        if stderr:
+            print("Avisos/erros: " + " | ".join(stderr.splitlines()[-8:]))
+
+    return dados
 
 
 def obter_detalhes_video(video_id):
