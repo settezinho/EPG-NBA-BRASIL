@@ -3,12 +3,10 @@
   <channel id="NBATV.us">
     <display-name>NBA TV</display-name>
     <display-name>NBA TV USA</display-name>
-    <icon src="https://cdn.nba.com/logos/nba/nba-logoman-75.svg" />
   </channel>
   <channel id="NBABRASIL.br">
     <display-name>NBA Brasil</display-name>
     <display-name>NBA Brasil YouTube</display-name>
-    <icon src="https://www.youtube.com/s/desktop/2b7f4b3a/img/favicon_144x144.png" />
   </channel>
   <programme channel="NBATV.us" start="20261214060000 +0000" stop="20261214063000 +0000">
     <title lang="en">Full Court</title>
