@@ -9,6 +9,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: epg-nba
+  cancel-in-progress: false
+
 jobs:
   atualizar-epg:
     runs-on: ubuntu-latest
@@ -19,134 +23,91 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-          persist-credentials: true
 
-      - name: Configurar Python
-        uses: actions/setup-python@v5
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
         with:
-          python-version: "3.12"
+          node-version: "20"
 
-      - name: Gerar arquivo XMLTV
+      - name: Baixar coletor EPG
+        run: |
+          git clone --depth 1 https://github.com/iptv-org/epg.git epg-source
+
+      - name: Instalar dependencias
+        working-directory: epg-source
+        run: npm ci
+
+      - name: Criar lista personalizada da NBA TV
+        working-directory: epg-source
+        run: |
+          cat > nba.channels.xml <<'XML'
+          <?xml version="1.0" encoding="UTF-8"?>
+          <channels>
+            <channel
+              site="tvinsider.com"
+              site_id="nba-tv"
+              lang="en"
+              xmltv_id="NBATV.us">NBA TV</channel>
+          </channels>
+          XML
+
+      - name: Baixar programacao verdadeira da NBA TV
+        working-directory: epg-source
+        run: |
+          npm run grab --- \
+            --channels=nba.channels.xml \
+            --output=../epg.xml \
+            --days=2
+
+      - name: Adicionar canal NBA Brasil e validar XML
         run: |
           python - <<'PY'
-          import urllib.request
-          import gzip
-          import re
-          import sys
           import xml.etree.ElementTree as ET
+          import sys
 
-          URL = "https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz"
+          arquivo = "epg.xml"
+          tree = ET.parse(arquivo)
+          root = tree.getroot()
 
-          tv = ET.Element("tv", {
-              "generator-info-name": "EPG NBA Brasil"
-          })
+          programas = root.findall("programme")
+
+          if not programas:
+              print("ERRO: a fonte nao retornou programas.")
+              sys.exit(1)
 
           canais = {
-              "NBATV.us": "NBA TV",
-              "NBABRASIL.br": "NBA Brasil"
+              canal.get("id")
+              for canal in root.findall("channel")
           }
 
-          for canal_id, nome in canais.items():
-              canal = ET.SubElement(tv, "channel", {"id": canal_id})
-              ET.SubElement(canal, "display-name").text = nome
+          if "NBATV.us" not in canais:
+              print("ERRO: canal NBATV.us nao encontrado.")
+              sys.exit(1)
 
-          print("Baixando fonte EPG...")
-
-          try:
-              requisicao = urllib.request.Request(
-                  URL,
-                  headers={"User-Agent": "Mozilla/5.0"}
+          if "NBABRASIL.br" not in canais:
+              canal = ET.Element(
+                  "channel",
+                  {"id": "NBABRASIL.br"}
               )
+              ET.SubElement(
+                  canal,
+                  "display-name"
+              ).text = "NBA Brasil"
 
-              with urllib.request.urlopen(requisicao, timeout=90) as resposta:
-                  dados = resposta.read()
+              primeiro_programa = root.find("programme")
+              indice = list(root).index(primeiro_programa)
+              root.insert(indice, canal)
 
-              if dados[:2] == b"\x1f\x8b":
-                  dados = gzip.decompress(dados)
-
-              origem = ET.fromstring(dados)
-
-          except Exception as erro:
-              print("ERRO ao baixar ou interpretar a fonte:", erro)
-              sys.exit(1)
-
-          def normalizar(texto):
-              return re.sub(r"[^a-z0-9]+", " ", texto.lower()).strip()
-
-          canais_origem = set()
-          candidatos = []
-
-          for canal in origem.findall("channel"):
-              canal_id = canal.get("id", "")
-              nomes = [
-                  (item.text or "").strip()
-                  for item in canal.findall("display-name")
-              ]
-
-              identificacao = normalizar(
-                  " ".join([canal_id] + nomes)
-              )
-
-              if "nba" in identificacao:
-                  candidatos.append((canal_id, nomes))
-
-              if re.search(r"\bnba\s*tv\b", identificacao):
-                  canais_origem.add(canal_id)
-
-          print("Canais NBA encontrados na fonte:")
-
-          for canal_id, nomes in candidatos:
-              print("ID:", canal_id, "| Nomes:", nomes)
-
-          if not canais_origem:
-              print("ERRO: a fonte nao apresentou um canal identificado como NBA TV.")
-              sys.exit(1)
-
-          programas_adicionados = 0
-
-          for programa in origem.findall("programme"):
-              canal_original = programa.get("channel")
-
-              if canal_original in canais_origem:
-                  programa.set("channel", "NBATV.us")
-                  tv.append(programa)
-                  programas_adicionados += 1
-
-          print("Programas NBA TV encontrados:", programas_adicionados)
-
-          if programas_adicionados == 0:
-              print("ERRO: nenhum programa da NBA TV foi encontrado.")
-              print("O XML vazio nao sera publicado.")
-              sys.exit(1)
-
-          ET.indent(tv, space="  ")
-
-          ET.ElementTree(tv).write(
-              "epg.xml",
+          ET.indent(tree, space="  ")
+          tree.write(
+              arquivo,
               encoding="utf-8",
               xml_declaration=True
           )
 
-          print("Arquivo epg.xml gerado com sucesso.")
-          print("Total de programas:", programas_adicionados)
-          PY
-
-      - name: Validar XMLTV
-        run: |
-          python - <<'PY'
-          import xml.etree.ElementTree as ET
-
-          raiz = ET.parse("epg.xml").getroot()
-
-          canais = raiz.findall("channel")
-          programas = raiz.findall("programme")
-
-          assert len(canais) == 2, "Quantidade de canais incorreta."
-          assert len(programas) > 0, "XML sem programas."
-
-          print("XML validado com sucesso.")
-          print("Canais:", len(canais))
-          print("Programas:", len(programas))
+          print("XMLTV validado.")
+          print("Programas reais da NBA TV:", len(programas))
+          print("Canal NBA Brasil cadastrado.")
           PY
 
       - name: Publicar EPG no GitHub
@@ -160,7 +121,7 @@ jobs:
           git add epg.xml
 
           if git diff --cached --quiet; then
-            echo "Nenhuma alteracao no XML."
+            echo "Nenhuma alteracao no EPG."
             exit 0
           fi
 
@@ -180,5 +141,5 @@ jobs:
             sleep 3
           done
 
-          echo "ERRO: nao foi possivel publicar apos 3 tentativas."
+          echo "Falha ao publicar o EPG."
           exit 1
