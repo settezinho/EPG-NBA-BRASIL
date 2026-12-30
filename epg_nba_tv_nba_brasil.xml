@@ -8,531 +8,6 @@
     <display-name>NBA Brasil</display-name>
     <display-name>NBA Brasil YouTube</display-name>
   </channel>
-  <programme channel="NBATV.us" start="20261228060000 +0000" stop="20261228063000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228063000 +0000" stop="20261228070000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228070000 +0000" stop="20261228073000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228073000 +0000" stop="20261228080000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228080000 +0000" stop="20261228083000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228083000 +0000" stop="20261228090000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228090000 +0000" stop="20261228093000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228093000 +0000" stop="20261228100000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228100000 +0000" stop="20261228103000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228103000 +0000" stop="20261228110000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228110000 +0000" stop="20261228113000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228113000 +0000" stop="20261228120000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228120000 +0000" stop="20261228123000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228123000 +0000" stop="20261228130000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228130000 +0000" stop="20261228133000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228133000 +0000" stop="20261228140000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228140000 +0000" stop="20261228143000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228143000 +0000" stop="20261228150000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228150000 +0000" stop="20261228153000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228153000 +0000" stop="20261228160000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228160000 +0000" stop="20261228170000 +0000">
-    <title lang="en">The Association</title>
-    <sub-title lang="en">Best of The Association</sub-title>
-    <desc lang="en">"The Association" celebrates the game, players and the culture of the NBA; informing and entertaining viewers with league news, analysis and storylines; guiding fans to the action across the league in real time.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p31467076_b_h8_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S2 E55</episode-num>
-    <previously-shown />
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228170000 +0000" stop="20261228190000 +0000">
-    <title lang="en">NBA Playback</title>
-    <desc lang="en">A look back at one of the best games in the NBA from the previous night.</desc>
-    <date>2025</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p31717868_b_h8_aa.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="NBATV.us" start="20261228190000 +0000" stop="20261228200000 +0000">
-    <title lang="en">Basketcast</title>
-    <desc lang="en">Analysis and commentary from various voices covering the league.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p31889632_b_h8_ab.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S2 E60</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme channel="NBATV.us" start="20261228200000 +0000" stop="20261228220000 +0000">
-    <title lang="en">NBA Shot Clock: Games of the Night</title>
-    <desc lang="en">Exciting action from the best NBA games of the night.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p32875991_b_h8_ab.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S2 E46</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme channel="NBATV.us" start="20261228220000 +0000" stop="20261228223000 +0000">
-    <title lang="en">NBA Action</title>
-    <sub-title lang="en">Celtics Surge, NBA Spreads Cheer</sub-title>
-    <desc lang="en">Featuring highlights from the basketball league; all the stars, all the games and everything you need to know about the NBA.</desc>
-    <credits>
-      <actor>Ian Eagle</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p448615_b_h8_ao.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">E38</episode-num>
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>L</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>A</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228223000 +0000" stop="20261228233000 +0000">
-    <title lang="en">The Association</title>
-    <sub-title lang="en">Best of The Association</sub-title>
-    <desc lang="en">"The Association" celebrates the game, players and the culture of the NBA; informing and entertaining viewers with league news, analysis and storylines; guiding fans to the action across the league in real time.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p31467076_b_h8_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S2 E55</episode-num>
-    <previously-shown />
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261228233000 +0000" stop="20261229013000 +0000">
-    <title lang="en">NBA Shot Clock: Games of the Week</title>
-    <sub-title lang="en">12/18-12/24</sub-title>
-    <desc lang="en">Watch the best NBA games of the week in a condensed format.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p31444695_b_h10_ad.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S2 E8</episode-num>
-    <previously-shown />
-  </programme>
-  <programme channel="NBATV.us" start="20261229013000 +0000" stop="20261229020000 +0000">
-    <title lang="en">NBA Rooks</title>
-    <sub-title lang="en">Idols</sub-title>
-    <desc lang="en">Catch up with the talented class of NBA rookies as they go head-to-head with the star players who inspired them.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18704629_b_h10_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="NBATV.us" start="20261229020000 +0000" stop="20261229040000 +0000">
-    <title lang="en">Live: The Association</title>
-    <desc lang="en">"The Association" celebrates the game, players and the culture of the NBA; informing and entertaining viewers with league news, analysis and storylines; guiding fans to the action across the league in real time.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p31467076_b_h8_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S2 E61</episode-num>
-    <premiere lang="en" />
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261229040000 +0000" stop="20261229050000 +0000">
-    <title lang="en">Enjoy the NBA Trivia Show</title>
-    <desc lang="en">Host Kenny Beecham puts his NBA expertise to the test against his colleague Pierre Andersen.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">Sports talk</category>
-    <icon src="http://dtil.tmsimg.com/assets/p32867433_b_h10_aa.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">E2</episode-num>
-    <previously-shown />
-  </programme>
-  <programme channel="NBATV.us" start="20261229050000 +0000" stop="20261229053000 +0000">
-    <title lang="en">Full Court</title>
-    <sub-title lang="en">12/28/26</sub-title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S1 E66</episode-num>
-    <premiere lang="en" />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="NBATV.us" start="20261229053000 +0000" stop="20261229060000 +0000">
-    <title lang="en">Full Court</title>
-    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-  </programme>
   <programme channel="NBATV.us" start="20261229060000 +0000" stop="20261229063000 +0000">
     <title lang="en">Full Court</title>
     <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
@@ -823,9 +298,11 @@
   <programme channel="NBATV.us" start="20261229170000 +0000" stop="20261229190000 +0000">
     <title lang="en">NBA Playback</title>
     <desc lang="en">A look back at one of the best games in the NBA from the previous night.</desc>
-    <date>2025</date>
+    <date>2026</date>
+    <category lang="en">Series</category>
     <category lang="en">Basketball</category>
     <icon src="http://dtil.tmsimg.com/assets/p31717868_b_h8_aa.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S2 E80</episode-num>
     <premiere lang="en" />
   </programme>
   <programme channel="NBATV.us" start="20261229190000 +0000" stop="20261229200000 +0000">
@@ -842,8 +319,10 @@
     <title lang="en">NBA Shot Clock: Games of the Night</title>
     <desc lang="en">Exciting action from the best NBA games of the night.</desc>
     <date>2026</date>
+    <category lang="en">Series</category>
     <category lang="en">Basketball</category>
     <icon src="http://dtil.tmsimg.com/assets/p32875991_b_h8_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S2 E47</episode-num>
     <premiere lang="en" />
   </programme>
   <programme channel="NBATV.us" start="20261229210000 +0000" stop="20261229230000 +0000">
@@ -875,9 +354,11 @@
   <programme channel="NBATV.us" start="20261230013000 +0000" stop="20261230053000 +0000">
     <title lang="en">Live: The Association</title>
     <desc lang="en">"The Association" celebrates the game, players and the culture of the NBA; informing and entertaining viewers with league news, analysis and storylines; guiding fans to the action across the league in real time.</desc>
-    <date>2025</date>
+    <date>2026</date>
+    <category lang="en">Series</category>
     <category lang="en">Basketball</category>
     <icon src="http://dtil.tmsimg.com/assets/p31467076_b_h8_aa.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S2 E62</episode-num>
     <premiere lang="en" />
     <rating system="Canadian Parental Rating">
       <value>G</value>
@@ -891,7 +372,6 @@
   </programme>
   <programme channel="NBATV.us" start="20261230053000 +0000" stop="20261230060000 +0000">
     <title lang="en">Full Court</title>
-    <sub-title lang="en">12/29/26</sub-title>
     <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
     <date>2026</date>
     <category lang="en">Series</category>
@@ -1223,9 +703,11 @@
   <programme channel="NBATV.us" start="20261230170000 +0000" stop="20261230190000 +0000">
     <title lang="en">NBA Playback</title>
     <desc lang="en">A look back at one of the best games in the NBA from the previous night.</desc>
-    <date>2025</date>
+    <date>2026</date>
+    <category lang="en">Series</category>
     <category lang="en">Basketball</category>
     <icon src="http://dtil.tmsimg.com/assets/p31717868_b_h8_aa.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S2 E81</episode-num>
     <premiere lang="en" />
   </programme>
   <programme channel="NBATV.us" start="20261230190000 +0000" stop="20261230200000 +0000">
@@ -1242,8 +724,10 @@
     <title lang="en">NBA Shot Clock: Games of the Night</title>
     <desc lang="en">Exciting action from the best NBA games of the night.</desc>
     <date>2026</date>
+    <category lang="en">Series</category>
     <category lang="en">Basketball</category>
     <icon src="http://dtil.tmsimg.com/assets/p32875991_b_h8_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S2 E48</episode-num>
     <premiere lang="en" />
   </programme>
   <programme channel="NBATV.us" start="20261230220000 +0000" stop="20261230230000 +0000">
@@ -1282,21 +766,12 @@
     <premiere lang="en" />
   </programme>
   <programme channel="NBATV.us" start="20261231053000 +0000" stop="20261231063000 +0000">
-    <title lang="en">Live: The Association</title>
-    <desc lang="en">"The Association" celebrates the game, players and the culture of the NBA; informing and entertaining viewers with league news, analysis and storylines; guiding fans to the action across the league in real time.</desc>
+    <title lang="en">Live: The Association: Postgame</title>
+    <desc lang="en">The Association will celebrate the game, players and the culture of the NBA; inform and entertain viewers with league news, analysis and storylines; and guide fans to the must-watch action across the league in real time.</desc>
     <date>2025</date>
     <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p31467076_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p31882586_b_h8_aa.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
   </programme>
   <programme channel="NBATV.us" start="20261231063000 +0000" stop="20261231070000 +0000">
     <title lang="en">Full Court</title>
@@ -1646,9 +1121,11 @@
   <programme channel="NBATV.us" start="20261231203000 +0000" stop="20261231223000 +0000">
     <title lang="en">NBA Playback</title>
     <desc lang="en">A look back at one of the best games in the NBA from the previous night.</desc>
-    <date>2025</date>
+    <date>2026</date>
+    <category lang="en">Series</category>
     <category lang="en">Basketball</category>
     <icon src="http://dtil.tmsimg.com/assets/p31717868_b_h8_aa.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S2 E82</episode-num>
     <premiere lang="en" />
   </programme>
   <programme channel="NBATV.us" start="20261231223000 +0000" stop="20261231230000 +0000">
@@ -1665,8 +1142,10 @@
     <title lang="en">NBA Shot Clock: Games of the Night</title>
     <desc lang="en">Exciting action from the best NBA games of the night.</desc>
     <date>2026</date>
+    <category lang="en">Series</category>
     <category lang="en">Basketball</category>
     <icon src="http://dtil.tmsimg.com/assets/p32875991_b_h8_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S2 E49</episode-num>
     <premiere lang="en" />
   </programme>
   <programme channel="NBATV.us" start="20270101003000 +0000" stop="20270101010000 +0000">
@@ -1698,46 +1177,28 @@
     </rating>
   </programme>
   <programme channel="NBATV.us" start="20270101010000 +0000" stop="20270101020000 +0000">
-    <title lang="en">Live: The Association</title>
-    <desc lang="en">"The Association" celebrates the game, players and the culture of the NBA; informing and entertaining viewers with league news, analysis and storylines; guiding fans to the action across the league in real time.</desc>
+    <title lang="en">Live: The Association: Pregame</title>
+    <desc lang="en">The Association will celebrate the game, players and the culture of the NBA; inform and entertain viewers with league news, analysis and storylines; and guide fans to the must-watch action across the league in real time.</desc>
     <date>2025</date>
     <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p31467076_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p31455862_b_h8_aa.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
   </programme>
   <programme channel="NBATV.us" start="20270101020000 +0000" stop="20270101043000 +0000">
     <title lang="en">Live: NBA Basketball</title>
-    <desc lang="en">The Suns host the Knicks in NBA regular-season play at Mortgage Matchup Center. New York arrive as one of the league's elite teams, while Phoenix have won two straight meetings against them.</desc>
+    <desc lang="en">The Phoenix Suns host the New York Knicks in NBA regular-season play at Mortgage Matchup Center. Phoenix have won the last two meetings between these sides, including a 106-99 road win at Madison Square Garden.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Basketball</category>
     <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003MBJCL.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
   <programme channel="NBATV.us" start="20270101043000 +0000" stop="20270101050000 +0000">
-    <title lang="en">Live: The Association</title>
-    <desc lang="en">"The Association" celebrates the game, players and the culture of the NBA; informing and entertaining viewers with league news, analysis and storylines; guiding fans to the action across the league in real time.</desc>
+    <title lang="en">Live: The Association: Postgame</title>
+    <desc lang="en">The Association will celebrate the game, players and the culture of the NBA; inform and entertain viewers with league news, analysis and storylines; and guide fans to the must-watch action across the league in real time.</desc>
     <date>2025</date>
     <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p31467076_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p31882586_b_h8_aa.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
   </programme>
   <programme channel="NBATV.us" start="20270101050000 +0000" stop="20270101053000 +0000">
     <title lang="en">Full Court</title>
@@ -1760,6 +1221,395 @@
     </rating>
   </programme>
   <programme channel="NBATV.us" start="20270101053000 +0000" stop="20270101060000 +0000">
+    <title lang="en">Full Court</title>
+    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
+    <date>2026</date>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="NBATV.us" start="20270101060000 +0000" stop="20270101063000 +0000">
+    <title lang="en">Full Court</title>
+    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
+    <date>2026</date>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="NBATV.us" start="20270101063000 +0000" stop="20270101070000 +0000">
+    <title lang="en">Full Court</title>
+    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
+    <date>2026</date>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="NBATV.us" start="20270101070000 +0000" stop="20270101073000 +0000">
+    <title lang="en">Full Court</title>
+    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
+    <date>2026</date>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="NBATV.us" start="20270101073000 +0000" stop="20270101080000 +0000">
+    <title lang="en">Full Court</title>
+    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
+    <date>2026</date>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="NBATV.us" start="20270101080000 +0000" stop="20270101083000 +0000">
+    <title lang="en">Full Court</title>
+    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
+    <date>2026</date>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="NBATV.us" start="20270101083000 +0000" stop="20270101090000 +0000">
+    <title lang="en">Full Court</title>
+    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
+    <date>2026</date>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="NBATV.us" start="20270101090000 +0000" stop="20270101093000 +0000">
+    <title lang="en">Full Court</title>
+    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
+    <date>2026</date>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="NBATV.us" start="20270101093000 +0000" stop="20270101100000 +0000">
+    <title lang="en">Full Court</title>
+    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
+    <date>2026</date>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="NBATV.us" start="20270101100000 +0000" stop="20270101103000 +0000">
+    <title lang="en">The Association: Post Up</title>
+    <sub-title lang="en">12/31/26</sub-title>
+    <desc lang="en">"The Association Post Up" looks back at the NBA highlights and news of the day.</desc>
+    <date>2027</date>
+    <category lang="en">Series</category>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p31406976_b_h10_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S2 E50</episode-num>
+    <premiere lang="en" />
+  </programme>
+  <programme channel="NBATV.us" start="20270101103000 +0000" stop="20270101110000 +0000">
+    <title lang="en">Full Court</title>
+    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
+    <date>2026</date>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="NBATV.us" start="20270101110000 +0000" stop="20270101113000 +0000">
+    <title lang="en">Full Court</title>
+    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
+    <date>2026</date>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="NBATV.us" start="20270101113000 +0000" stop="20270101120000 +0000">
+    <title lang="en">The Association: Post Up</title>
+    <desc lang="en">"The Association Post Up" looks back at the NBA highlights and news of the day.</desc>
+    <date>2025</date>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p31406976_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="NBATV.us" start="20270101120000 +0000" stop="20270101124500 +0000">
+    <title lang="en">NBA Nightcap: Amazon</title>
+    <desc lang="en">A wrap-up of the night's NBA action.</desc>
+    <date>2025</date>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p31583103_b_h10_ab.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="NBATV.us" start="20270101124500 +0000" stop="20270101133000 +0000">
+    <title lang="en">NBA Nightcap: Amazon</title>
+    <desc lang="en">A wrap-up of the night's NBA action.</desc>
+    <date>2025</date>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p31583103_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="NBATV.us" start="20270101133000 +0000" stop="20270101140000 +0000">
+    <title lang="en">Full Court</title>
+    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
+    <date>2026</date>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="NBATV.us" start="20270101140000 +0000" stop="20270101143000 +0000">
+    <title lang="en">Full Court</title>
+    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
+    <date>2026</date>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="NBATV.us" start="20270101143000 +0000" stop="20270101150000 +0000">
+    <title lang="en">Full Court</title>
+    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
+    <date>2026</date>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="NBATV.us" start="20270101150000 +0000" stop="20270101153000 +0000">
+    <title lang="en">The Association: Post Up</title>
+    <desc lang="en">"The Association Post Up" looks back at the NBA highlights and news of the day.</desc>
+    <date>2025</date>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p31406976_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="NBATV.us" start="20270101153000 +0000" stop="20270101160000 +0000">
+    <title lang="en">Full Court</title>
+    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
+    <date>2026</date>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="NBATV.us" start="20270101160000 +0000" stop="20270101170000 +0000">
+    <title lang="en">Best of The Association</title>
+    <date>2026</date>
+    <category lang="en">Special</category>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34946763_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="NBATV.us" start="20270101170000 +0000" stop="20270101190000 +0000">
+    <title lang="en">NBA Playback</title>
+    <desc lang="en">A look back at one of the best games in the NBA from the previous night.</desc>
+    <date>2027</date>
+    <category lang="en">Series</category>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p31717868_b_h8_aa.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S2 E83</episode-num>
+    <premiere lang="en" />
+  </programme>
+  <programme channel="NBATV.us" start="20270101190000 +0000" stop="20270101200000 +0000">
+    <title lang="en">Basketcast</title>
+    <desc lang="en">Analysis and commentary from various voices covering the league.</desc>
+    <date>2027</date>
+    <category lang="en">Series</category>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p31889632_b_h8_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S2 E64</episode-num>
+    <premiere lang="en" />
+  </programme>
+  <programme channel="NBATV.us" start="20270101200000 +0000" stop="20270101220000 +0000">
+    <title lang="en">Live: NBA G League Basketball</title>
+    <desc lang="en">From Westchester County Center in White Plains, N.Y.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003TDRST.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="NBATV.us" start="20270101220000 +0000" stop="20270102003000 +0000">
+    <title lang="en">Live: NBA Basketball</title>
+    <desc lang="en">The Wizards host the Spurs in NBA regular-season play at Capital One Arena. The Spurs have won four straight against Washington, including a 124-113 victory at this arena.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003MBJ8R.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="NBATV.us" start="20270102003000 +0000" stop="20270102030000 +0000">
+    <title lang="en">Live: NBA Basketball</title>
+    <desc lang="en">The Pistons host the Magic in NBA regular-season play at Little Caesars Arena. Orlando won the last meeting at this venue, 108-101, and the Pistons will be eager to return the favor.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003MBJV2.jpg?w=960&amp;h=540" />
+    <premiere lang="en" />
+  </programme>
+  <programme channel="NBATV.us" start="20270102030000 +0000" stop="20270102050000 +0000">
+    <title lang="en">Live: The Association</title>
+    <desc lang="en">"The Association" celebrates the game, players and the culture of the NBA; informing and entertaining viewers with league news, analysis and storylines; guiding fans to the action across the league in real time.</desc>
+    <date>2027</date>
+    <category lang="en">Series</category>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p31467076_b_h8_aa.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S2 E63</episode-num>
+    <premiere lang="en" />
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="NBATV.us" start="20270102050000 +0000" stop="20270102053000 +0000">
+    <title lang="en">Full Court</title>
+    <sub-title lang="en">01/01/2027</sub-title>
+    <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
+    <date>2027</date>
+    <category lang="en">Series</category>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34255000_b_h10_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E70</episode-num>
+    <premiere lang="en" />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="NBATV.us" start="20270102053000 +0000" stop="20270102060000 +0000">
     <title lang="en">Full Court</title>
     <desc lang="en">Catch up on the night's NBA action with a fast-paced recap featuring game highlights, standout performances and postgame sound.</desc>
     <date>2026</date>
